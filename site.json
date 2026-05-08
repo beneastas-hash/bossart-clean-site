@@ -1,0 +1,82 @@
+{
+  "brand": {
+    "name": "BossArt Paris Rénovation",
+    "logo": "/images/uploads/logo.png"
+  },
+  "hero": {
+    "badge": "Paris et les environs de Paris",
+    "title": "Rénovation intérieure clé en main",
+    "subtitle": "Appartement, studio, salle de bain, cuisine, électricité, plomberie, peinture, parquet, carrelage et finitions soignées."
+  },
+  "services": [
+    {
+      "number": "01",
+      "title": "Rénovation complète",
+      "text": "Appartement, studio, préparation, réseaux, sols, murs et finitions."
+    },
+    {
+      "number": "02",
+      "title": "Salle de bain",
+      "text": "Plomberie, carrelage, douche, baignoire, meuble vasque et accessoires."
+    },
+    {
+      "number": "03",
+      "title": "Cuisine",
+      "text": "Pose cuisine IKEA, adaptation, crédence, éclairage LED et finitions."
+    },
+    {
+      "number": "04",
+      "title": "Électricité",
+      "text": "Prises, éclairage, tableau, modifications et installation propre."
+    },
+    {
+      "number": "05",
+      "title": "Plomberie",
+      "text": "Alimentation, évacuation, raccordements, robinetterie et sanitaires."
+    },
+    {
+      "number": "06",
+      "title": "Peinture & sols",
+      "text": "Enduit, ponçage, peinture, parquet, plinthes et carrelage."
+    }
+  ],
+  "budget": {
+    "line1_label": "Studio 20 m²",
+    "line1_price": "à partir de 20 000 €",
+    "line2_label": "Rénovation complète",
+    "line2_price": "35 000 € – 50 000 €",
+    "note": "Prix indicatifs. Le prix final dépend des matériaux, finitions et contraintes techniques."
+  },
+  "gallery": {
+    "before": "/images/uploads/avant.jpg",
+    "after": "/images/uploads/apres.jpg",
+    "photos": [
+      {
+        "image": "/images/uploads/chantier-1.jpg",
+        "alt": "Photo chantier 1"
+      },
+      {
+        "image": "/images/uploads/chantier-2.jpg",
+        "alt": "Photo chantier 2"
+      },
+      {
+        "image": "/images/uploads/chantier-3.jpg",
+        "alt": "Photo chantier 3"
+      },
+      {
+        "image": "/images/uploads/chantier-4.jpg",
+        "alt": "Photo chantier 4"
+      },
+      {
+        "image": "/images/uploads/chantier-5.jpg",
+        "alt": "Photo chantier 5"
+      }
+    ]
+  },
+  "contact": {
+    "phone": "06 46 80 24 72",
+    "phone_link": "+33646802472",
+    "email": "bossart@gmail.com",
+    "whatsapp": "33646802472"
+  }
+}
